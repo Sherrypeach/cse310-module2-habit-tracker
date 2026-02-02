@@ -1,0 +1,3 @@
+node_modules/
+habit-tracker.sqlite
+.DS_Store

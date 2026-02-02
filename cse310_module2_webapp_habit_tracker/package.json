@@ -1,0 +1,24 @@
+{
+  "name": "cse310-module2-web-app-habit-tracker",
+  "version": "1.0.0",
+  "description": "BYU-Idaho CSE 310 Module #2 (Web Apps) - Simple Habit Tracker with Express + SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "cse310",
+    "web-app",
+    "express",
+    "sqlite",
+    "habit-tracker"
+  ],
+  "author": "Castor Josue Perche Molina",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}

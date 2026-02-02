@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE 310 Habit Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Habit Tracker</h1>
+      <p class="subtitle">CSE 310 Module #2 (Web Apps) • Today: <strong><%= today %></strong></p>
+    </header>
+
+    <% if (error) { %>
+      <div class="alert"><%= error %></div>
+    <% } %>
+
+    <section class="card">
+      <h2>Add a habit</h2>
+      <form action="/habits" method="POST" class="row">
+        <input
+          type="text"
+          name="name"
+          placeholder="Example: Drink water"
+          maxlength="40"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+      <p class="hint">Tip: Keep names short so the dashboard stays clean.</p>
+    </section>
+
+    <section class="card">
+      <h2>Your habits</h2>
+
+      <% if (habits.length === 0) { %>
+        <p class="empty">No habits yet. Add your first one above.</p>
+      <% } else { %>
+        <ul class="list">
+          <% habits.forEach(h => { %>
+            <li class="item">
+              <div class="left">
+                <span class="name"><%= h.name %></span>
+                <% if (h.isDone) { %>
+                  <span class="badge done">Done</span>
+                <% } else { %>
+                  <span class="badge notdone">Not done</span>
+                <% } %>
+              </div>
+
+              <div class="actions">
+                <% if (!h.isDone) { %>
+                  <form action="/habits/<%= h.id %>/done" method="POST">
+                    <button class="secondary" type="submit">Mark done</button>
+                  </form>
+                <% } %>
+
+                <form action="/habits/<%= h.id %>/delete" method="POST"
+                      onsubmit="return confirm('Delete this habit?');">
+                  <button class="danger" type="submit">Delete</button>
+                </form>
+              </div>
+            </li>
+          <% }) %>
+        </ul>
+      <% } %>
+    </section>
+
+    <footer class="footer">
+      <p>
+        This project demonstrates server routing, forms, persistence with SQLite,
+        and server-rendered views with EJS.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
