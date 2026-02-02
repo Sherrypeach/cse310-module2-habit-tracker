@@ -1,57 +1,61 @@
-# CSE 310 Module #2 – Web App: Habit Tracker (Express + SQLite)
+# CSE 310 Module 2 – Web App Habit Tracker
 
-This project is a simple **Habit Tracker** web application built with **Node.js**, **Express**, **EJS**, and **SQLite**.
-It was created for **CSE 310 – Applied Programming** (BYU‑Idaho / BYU‑Pathway Worldwide).
+This project was created for **CSE 310: Applied Programming** (BYU-Idaho / BYU-Pathway Worldwide).
+It is a simple **Habit Tracker web application** built using **JavaScript**, **Node.js**, **Express**, **EJS**, and **SQLite**.
 
-## Video Demo (Required)
-**Video Link (4–5 minutes, includes face + running demo + code walkthrough):**
-- Paste your video link here: **<VIDEO_LINK_HERE>**
+The purpose of this project is to demonstrate web application development, server-side routing, form handling, and data persistence.
 
-> Note: Your course instructions say the video **must include your face** (talking head) and a demo + walkthrough.
+---
 
-## Development Environment
-- Node.js (LTS recommended)
-- npm
-- Visual Studio Code (recommended)
+## Features
+- Add new habits
+- Mark habits as completed for the current day
+- Delete habits
+- Data persists using a SQLite database
 
-## Getting Started
-1. Download/clone the repository
-2. Install dependencies:
+---
+
+## Technologies Used
+- JavaScript (Node.js)
+- Express
+- EJS (templating engine)
+- SQLite
+- HTML & CSS
+
+---
+
+## How to Run the Project
+1. Install dependencies:
    ```bash
    npm install
    ```
-3. Start the app:
+
+2. Start the server:
    ```bash
    npm start
    ```
-4. Open in your browser:
-   - http://localhost:3000
 
-## How to Use
-- Add a new habit (example: “Read 10 pages”)
-- Click **Mark done** to complete a habit for today
-- Click **Delete** to remove a habit
+3. Open your browser and go to:
+   ```
+   http://localhost:3000
+   ```
+
+---
+
+## Video Demo
+4–5 minute demo and code walkthrough (includes talking head):
+https://drive.google.com/file/d/1CM1j-TOloxXxwTT7Zaaj3E121CO_jcsc/view?usp=sharing
+
+---
 
 ## Project Structure
-- `server.js` – Express server + routes + validation
-- `db.js` – SQLite database initialization + queries
-- `views/index.ejs` – UI template (server-rendered)
-- `public/styles.css` – Styling
-- `habit-tracker.sqlite` – SQLite DB file (created automatically)
+- `server.js` – Express server and routes
+- `db.js` – SQLite database setup and queries
+- `views/` – EJS templates
+- `public/` – CSS styles
+- `package.json` – Project configuration
 
-## Features Implemented
-- Server-side routing with Express
-- HTML forms and input validation
-- Data persistence using SQLite
-- Server-rendered views using EJS
-- Simple UI styling without external frameworks
+---
 
-## Useful Websites
-- Express documentation: https://expressjs.com/
-- EJS documentation: https://ejs.co/
-- sqlite3 for Node: https://www.npmjs.com/package/sqlite3
-
-## Future Work
-- Add a “streaks” page (show last 7 days)
-- Allow editing habit names
-- Add categories and filters
+## Author
+Castor Josue Perche Molina
